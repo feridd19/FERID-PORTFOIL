@@ -1,0 +1,2 @@
+# matplotlib yalnız PNG qrafik üçündür (ixtiyari)
+matplotlib>=3.5
